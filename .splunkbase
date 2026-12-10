@@ -1,0 +1,14 @@
+# Heatmap - Custom Visualization. Id and version come from package/default/app.conf
+# (id heatmap_app, version 1.0.3). package/app.manifest sets commonInformationModels
+# to null, so SPLUNKBASE_SPLUNK_CIM_VERSION is omitted (v0.0.9 allows that).
+#
+# SPLUNKBASE_ID is the numeric id in the repo description:
+# https://splunkbase.splunk.com/app/3159/
+# SPLUNKBASE_SPLUNK_VERSION is version_compatibility from the last public listing
+# snapshot (Wayback Machine, 2025-07-17): ["7.0"], with an empty CIM list.
+# That snapshot also set is_archived=true. On 2026-12-10 the public page and
+# GET /api/v1/app/3159/ and /api/v1/app/3159/release/ all returned 404, and v2
+# search did not return this app. 7.0 is the declared listing value, not a
+# guess at current Splunk releases.
+SPLUNKBASE_ID=3159
+SPLUNKBASE_SPLUNK_VERSION=7.0
